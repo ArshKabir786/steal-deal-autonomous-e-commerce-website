@@ -1,0 +1,12 @@
+# Compiled Java bytecode
+out/
+*.class
+
+# Scratch / temporary files
+temp.jpg
+test_image.txt
+src/img/test_unsplash.jpg
+
+# OS metadata
+.DS_Store
+Thumbs.db
